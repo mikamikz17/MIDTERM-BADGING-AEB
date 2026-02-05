@@ -1,0 +1,8 @@
+<h2>{{ 'Latest Updates' | uppercase }}</h2>
+
+<ul>
+  <li *ngFor="let post of latestPosts$ | async">
+    <strong>{{ post.title | uppercase }}</strong><br />
+    {{ post.body | truncate:80 }}
+  </li>
+</ul>

@@ -1,0 +1,66 @@
+/* Container styling */
+.services-container {
+  background: linear-gradient(135deg, #fdf2ff, #e6f7ff);
+  min-height: 100vh;
+  padding: 40px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Heading */
+.services-container h2 {
+  text-align: center;
+  color: #ff5c8d;
+  margin-bottom: 20px;
+}
+
+/* Search bar */
+.services-container input[type="text"] {
+  display: block;
+  margin: 0 auto 30px auto;
+  width: 60%;
+  padding: 12px;
+  border: 2px solid #ffd6e7;
+  border-radius: 10px;
+  font-size: 1em;
+  outline: none;
+}
+
+.services-container input[type="text"]:focus {
+  border-color: #ff5c8d;
+  box-shadow: 0 0 6px rgba(255, 92, 141, 0.4);
+}
+
+/* Service list */
+.services-container ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* Each service card */
+.services-container li {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.services-container li strong {
+  color: #0077b6;
+  display: block;
+  margin-bottom: 8px;
+  font-size: 1.1em;
+}
+
+.services-container li:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.services-container li p {
+  color: #444;
+  font-size: 0.95em;
+}

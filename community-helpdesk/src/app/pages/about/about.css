@@ -1,0 +1,42 @@
+.about-container {
+  background: linear-gradient(135deg, #ffe6f0, #e6f7ff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.about-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 30px;
+  max-width: 600px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.about-card h2 {
+  color: #ff5c8d;
+  margin-bottom: 20px;
+}
+
+.about-card .intro {
+  font-size: 1.1em;
+  color: #444;
+  background: #fff0f6;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.about-card .date {
+  font-size: 1em;
+  color: #555;
+}
+
+.about-card .date span {
+  font-weight: bold;
+  color: #0077b6;
+}
